@@ -1,17 +1,3 @@
-# 도란도란 (DORAN)
-
-[![CI](https://github.com/Neuk9/DORAN/actions/workflows/ci.yml/badge.svg)](https://github.com/Neuk9/DORAN/actions/workflows/ci.yml)
-[![E2E](https://github.com/Neuk9/DORAN/actions/workflows/e2e.yml/badge.svg)](https://github.com/Neuk9/DORAN/actions/workflows/e2e.yml)
-
-> AI 기반 개인 맞춤형 공공자원 추천 및 지역별 수요·공급 격차 분석 플랫폼  
-> 운영 서비스: https://doran.stda.app
-
-주민이 일상 말이나 음성으로 자신의 상황을 말하면 AI가 복지·교육·문화 공공자원을 **자격·거리·비용·운영시간** 기준으로 매칭해 바로 신청·길찾기까지 연결하고, 동시에 **읍면동 단위 수요·공급 격차와 미보유 필요 공공시설**을 실시간 공공데이터로 분석하는 웹 서비스입니다.
-
-- 핵심 원칙: **LLM은 자연어 이해와 브리핑**, **자격 판정·랭킹·격차 산출은 결정론**
-- 개인정보: 상담 원문 미저장, LLM 전송 전 PII 마스킹, 익명 체크리스트 24시간 TTL 자동 만료
-- 안전 대응: 위기 신호(자해·학대·단전·단수 등)는 LLM 호출 없이 112·119·129·1366을 즉시 안내
-
 # 데이터 분석 과제 보고서
 
 ## 데이터분석 프로젝트 설명
@@ -92,11 +78,11 @@
 
 ## 프로젝트 계획서와 발표자료
 
-| 자료 | 링크 | 비고 |
-|---|---|---|
-| 프로젝트 계획서 | [계획서.hwp](assignment/%EA%B3%84%ED%9A%8D%EC%84%9C.hwp) | 기획 배경, 요구사항, 일정 |
-| 중간 발표자료 | [PPT](링크) | 진행 상황, 데이터 파이프라인 |
-| 최종 발표자료 | [PPT](링크) | 분석 결과, 시연, 회고 |
+| 자료            | 링크                                                     | 비고                         |
+| --------------- | -------------------------------------------------------- | ---------------------------- |
+| 프로젝트 계획서 | [계획서.hwp](assignment/%EA%B3%84%ED%9A%8D%EC%84%9C.hwp) | 기획 배경, 요구사항, 일정    |
+| 중간 발표자료   | [PPT](링크)                                              | 진행 상황, 데이터 파이프라인 |
+| 최종 발표자료   | [PPT](링크)                                              | 분석 결과, 시연, 회고        |
 
 ## 시연 영상
 
@@ -117,6 +103,20 @@
 | 운영 서비스 | https://doran.stda.app | Next.js 웹 + FastAPI API |
 
 ---
+
+# 도란도란 (DORAN)
+
+[![CI](https://github.com/Neuk9/DORAN/actions/workflows/ci.yml/badge.svg)](https://github.com/Neuk9/DORAN/actions/workflows/ci.yml)
+[![E2E](https://github.com/Neuk9/DORAN/actions/workflows/e2e.yml/badge.svg)](https://github.com/Neuk9/DORAN/actions/workflows/e2e.yml)
+
+> AI 기반 개인 맞춤형 공공자원 추천 및 지역별 수요·공급 격차 분석 플랫폼  
+> 운영 서비스: https://doran.stda.app
+
+주민이 일상 말이나 음성으로 자신의 상황을 말하면 AI가 복지·교육·문화 공공자원을 **자격·거리·비용·운영시간** 기준으로 매칭해 바로 신청·길찾기까지 연결하고, 동시에 **읍면동 단위 수요·공급 격차와 미보유 필요 공공시설**을 실시간 공공데이터로 분석하는 웹 서비스입니다.
+
+- 핵심 원칙: **LLM은 자연어 이해와 브리핑**, **자격 판정·랭킹·격차 산출은 결정론**
+- 개인정보: 상담 원문 미저장, LLM 전송 전 PII 마스킹, 익명 체크리스트 24시간 TTL 자동 만료
+- 안전 대응: 위기 신호(자해·학대·단전·단수 등)는 LLM 호출 없이 112·119·129·1366을 즉시 안내
 
 # 서비스 문서
 
